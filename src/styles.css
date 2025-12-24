@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+::selection {
+  background: rgba(102, 103, 171, 0.35);
+}
+
+a { text-underline-offset: 4px; }
